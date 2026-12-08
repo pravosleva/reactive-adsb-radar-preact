@@ -1,0 +1,23 @@
+{
+  "name": "reactive-adsb-radar-preact",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "deploy:docs": "bash ./copy-docs.sh"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.0.1",
+    "leaflet": "^1.9.4",
+    "preact": "^10.26.4"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.1",
+    "@types/leaflet": "^1.9.16",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
